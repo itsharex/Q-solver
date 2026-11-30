@@ -1773,19 +1773,6 @@
       "text"
     ]
   },
-  "ling-3.0-tiny": {
-    "provider": "inclusionai",
-    "name": "inclusionAI: Ling 3.0 Tiny",
-    "description": "Ling 3.0 Tiny is a mixture-of-experts model from InclusionAI, with 1.3B active parameters out of 7.9B total. It is designed for responsive agents, instruction following, and multi-turn conversations, with switchable...",
-    "supports_image": false,
-    "context_length": 262144,
-    "inputs": [
-      "text"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
   "muse-spark-1.2": {
     "provider": "meta",
     "name": "Meta: Muse Spark 1.2",
@@ -2201,7 +2188,7 @@
   },
   "glm-5.2": {
     "provider": "z-ai",
-    "name": "Z.ai: GLM 5.2 (batch)",
+    "name": "Z.ai: GLM 5.2",
     "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
     "supports_image": false,
     "context_length": 1048576,
@@ -2251,20 +2238,6 @@
       "text",
       "image",
       "file"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
-  "nemotron-3.5-content-safety": {
-    "provider": "nvidia",
-    "name": "NVIDIA: Nemotron 3.5 Content Safety",
-    "description": "NVIDIA Nemotron 3.5 Content Safety is a compact 4B-parameter multimodal guardrail model from NVIDIA, fine-tuned from Google Gemma-3-4B. It moderates both inputs to and responses from LLMs and VLMs, accepting...",
-    "supports_image": true,
-    "context_length": 131072,
-    "inputs": [
-      "text",
-      "image"
     ],
     "outputs": [
       "text"
