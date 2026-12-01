@@ -1,10 +1,118 @@
 {
+  "toolcall": {
+    "provider": "scaledown",
+    "name": "ScaleDown: Toolcall (free)",
+    "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
+    "supports_image": false,
+    "context_length": 1000000,
+    "inputs": [
+      "text"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
+  "gemini-hydrogen-latest": {
+    "provider": "~google",
+    "name": "Google: Gemini Hydrogen Latest",
+    "description": "This model always redirects to the latest model in the Gemini Hydrogen family.",
+    "supports_image": true,
+    "context_length": 1048576,
+    "inputs": [
+      "audio",
+      "file",
+      "image",
+      "text",
+      "video"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
+  "gemini-carbon-latest": {
+    "provider": "~google",
+    "name": "Google: Gemini Carbon Latest",
+    "description": "This model always redirects to the latest model in the Gemini Carbon family.",
+    "supports_image": true,
+    "context_length": 1048576,
+    "inputs": [
+      "audio",
+      "file",
+      "image",
+      "text",
+      "video"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
+  "gemini-neon-latest": {
+    "provider": "~google",
+    "name": "Google: Gemini Neon Latest",
+    "description": "This model always redirects to the latest model in the Gemini Neon family.",
+    "supports_image": true,
+    "context_length": 1048576,
+    "inputs": [
+      "audio",
+      "file",
+      "image",
+      "text",
+      "video"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
+  "kimi-pro-latest": {
+    "provider": "~moonshotai",
+    "name": "MoonshotAI: Kimi Pro Latest",
+    "description": "This model always redirects to the latest model in the Kimi Pro family.",
+    "supports_image": true,
+    "context_length": 1048576,
+    "inputs": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
+  "step-5": {
+    "provider": "stepfun",
+    "name": "StepFun: Step 5",
+    "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it...",
+    "supports_image": true,
+    "context_length": 1000000,
+    "inputs": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
   "lingsante-3.1-air-vl": {
     "provider": "inclusionai",
     "name": "inclusionAI: LingSante 3.1 Air VL",
     "description": "LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE. It takes text and up to 16 images (scans, skin and meal photos, lab...",
     "supports_image": true,
     "context_length": 131072,
+    "inputs": [
+      "text",
+      "image"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
+  "ling-3.2-air": {
+    "provider": "inclusionai",
+    "name": "inclusionAI: Ling 3.2 Air",
+    "description": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understanding. It employs a hybrid-linear Mixture-of-Experts (MoE) architecture...",
+    "supports_image": true,
+    "context_length": 262144,
     "inputs": [
       "text",
       "image"
@@ -272,20 +380,6 @@
       "image",
       "text",
       "video"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
-  "nex-n2.6": {
-    "provider": "nex-agi",
-    "name": "Nex AGI: Nex-N2.6",
-    "description": "Nex-N2.6 is an agentic model from Nex AGI, built on [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash-BF16) with about 321B parameters. It is suited for computer use, coding, and long-horizon tasks that involve tools. Compared with...",
-    "supports_image": true,
-    "context_length": 262144,
-    "inputs": [
-      "text",
-      "image"
     ],
     "outputs": [
       "text"
@@ -593,34 +687,6 @@
       "text"
     ]
   },
-  "moondream3-preview": {
-    "provider": "moondream",
-    "name": "Moondream: Moondream 3 Preview",
-    "description": "Moondream 3 Preview is a vision-language model from Moondream with 9B total parameters and 2B active (mixture-of-experts). It handles visual question answering, captioning, OCR, and visual reasoning over images, with...",
-    "supports_image": true,
-    "context_length": 32000,
-    "inputs": [
-      "text",
-      "image"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
-  "moondream3.1-9b-a2b": {
-    "provider": "moondream",
-    "name": "Moondream: Moondream 3.1",
-    "description": "Moondream 3.1 is a vision-language model from Moondream, the successor to Moondream 3 Preview, with 9B total parameters and 2B active (mixture-of-experts). It handles visual question answering, captioning, OCR, and...",
-    "supports_image": true,
-    "context_length": 32000,
-    "inputs": [
-      "text",
-      "image"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
   "muse-spark-open": {
     "provider": "meta",
     "name": "Meta: Muse Spark Open",
@@ -749,7 +815,7 @@
     "name": "StepFun: Step 5 Preview",
     "description": "Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters). It performs strongly in software engineering and professional...",
     "supports_image": true,
-    "context_length": 1000000,
+    "context_length": 262144,
     "inputs": [
       "text",
       "image",
@@ -1319,34 +1385,6 @@
     "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
     "supports_image": true,
     "context_length": 1048576,
-    "inputs": [
-      "text",
-      "image"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
-  "nex-n2.5-mini": {
-    "provider": "nex-agi",
-    "name": "Nex AGI: Nex-N2.5-Mini",
-    "description": "Nex-N2.5 is an agentic model built to turn goals into working, verified outcomes. Its core strength is agentic coding within a visual feedback loop: it can explore codebases, implement multi-file...",
-    "supports_image": true,
-    "context_length": 262144,
-    "inputs": [
-      "text",
-      "image"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
-  "nex-n2.5-pro": {
-    "provider": "nex-agi",
-    "name": "Nex AGI: Nex-N2.5-Pro",
-    "description": "Nex-N2.5 is an agentic model built to turn goals into working, verified outcomes. Its core strength is agentic coding within a visual feedback loop: it can explore codebases, implement multi-file...",
-    "supports_image": true,
-    "context_length": 262144,
     "inputs": [
       "text",
       "image"
@@ -3710,22 +3748,6 @@
       "text"
     ]
   },
-  "gpt-5-image-mini": {
-    "provider": "openai",
-    "name": "OpenAI: GPT-5 Image Mini",
-    "description": "GPT-5 Image Mini combines OpenAI's advanced language capabilities, powered by [GPT-5 Mini](https://openrouter.ai/openai/gpt-5-mini), with GPT Image 1 Mini for efficient image generation. This natively multimodal model features superior instruction following, text...",
-    "supports_image": true,
-    "context_length": 400000,
-    "inputs": [
-      "file",
-      "image",
-      "text"
-    ],
-    "outputs": [
-      "image",
-      "text"
-    ]
-  },
   "claude-haiku-4.5": {
     "provider": "anthropic",
     "name": "Anthropic: Claude Haiku 4.5 (batch)",
@@ -3830,7 +3852,7 @@
   },
   "claude-sonnet-4.5": {
     "provider": "anthropic",
-    "name": "Anthropic: Claude Sonnet 4.5 (batch)",
+    "name": "Anthropic: Claude Sonnet 4.5",
     "description": "Claude Sonnet 4.5 is Anthropic’s most advanced Sonnet model to date, optimized for real-world agents and coding workflows. It delivers state-of-the-art performance on coding benchmarks such as SWE-bench Verified, with...",
     "supports_image": true,
     "context_length": 1000000,
@@ -4258,40 +4280,6 @@
     "inputs": [
       "image",
       "text"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
-  "gemini-2.5-flash": {
-    "provider": "google",
-    "name": "Google: Gemini 2.5 Flash",
-    "description": "Gemini 2.5 Flash is Google's state-of-the-art workhorse model, specifically designed for advanced reasoning, coding, mathematics, and scientific tasks. It includes built-in \"thinking\" capabilities, enabling it to provide responses with greater...",
-    "supports_image": true,
-    "context_length": 1048576,
-    "inputs": [
-      "file",
-      "image",
-      "text",
-      "audio",
-      "video"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
-  "gemini-2.5-pro": {
-    "provider": "google",
-    "name": "Google: Gemini 2.5 Pro",
-    "description": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to reason through responses with enhanced accuracy...",
-    "supports_image": true,
-    "context_length": 1048576,
-    "inputs": [
-      "text",
-      "image",
-      "file",
-      "audio",
-      "video"
     ],
     "outputs": [
       "text"
@@ -4947,19 +4935,6 @@
     "description": "command-r-plus-08-2024 is an update of the [Command R+](/models/cohere/command-r-plus) with roughly 50% higher throughput and 25% lower latencies as compared to the previous Command R+ version, while keeping the hardware footprint...",
     "supports_image": false,
     "context_length": 128000,
-    "inputs": [
-      "text"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
-  "l3.1-euryale-70b": {
-    "provider": "sao10k",
-    "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-    "description": "Euryale L3.1 70B v2.2 is a model focused on creative roleplay from [Sao10k](https://ko-fi.com/sao10k). It is the successor of [Euryale L3 70B v2.1](/models/sao10k/l3-euryale-70b).",
-    "supports_image": false,
-    "context_length": 131072,
     "inputs": [
       "text"
     ],
