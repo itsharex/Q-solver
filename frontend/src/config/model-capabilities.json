@@ -1,4 +1,18 @@
 {
+  "deepseek-v4.1-flash-1214": {
+    "provider": "deepseek",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+    "supports_image": true,
+    "context_length": 1048576,
+    "inputs": [
+      "text",
+      "image"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
   "gpt-6.3-astra": {
     "provider": "openai",
     "name": "OpenAI: GPT-6.3 Astra (batch)",
@@ -1769,14 +1783,12 @@
   },
   "glm-latest": {
     "provider": "~z-ai",
-    "name": "Z.ai: GLM Latest",
+    "name": "Z.ai: GLM Latest (free)",
     "description": "This model always redirects to the latest GLM model from Z.ai.",
-    "supports_image": true,
+    "supports_image": false,
     "context_length": 1048576,
     "inputs": [
-      "text",
-      "image",
-      "video"
+      "text"
     ],
     "outputs": [
       "text"
@@ -1797,7 +1809,7 @@
   },
   "glm-5.3": {
     "provider": "z-ai",
-    "name": "Z.ai: GLM 5.3 (batch)",
+    "name": "Z.ai: GLM 5.3 (free)",
     "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
     "supports_image": false,
     "context_length": 1048576,
