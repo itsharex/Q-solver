@@ -1,7 +1,20 @@
 {
+  "toolcall-fast": {
+    "provider": "scaledown",
+    "name": "ScaleDown: Toolcall Fast (free)",
+    "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+    "supports_image": false,
+    "context_length": 100000,
+    "inputs": [
+      "text"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
   "deepseek-v4.1-flash-1214": {
     "provider": "deepseek",
-    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
     "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
     "supports_image": true,
     "context_length": 1048576,
@@ -1524,21 +1537,6 @@
       "text",
       "image",
       "file"
-    ],
-    "outputs": [
-      "text"
-    ]
-  },
-  "ling-3.0-flash-vl": {
-    "provider": "inclusionai",
-    "name": "inclusionAI: Ling 3.0 Flash VL",
-    "description": "Ling 3.0 Flash VL builds on Ling 3.0 Flash (124B total / 5.5B active MoE from InclusionAI), further strengthening its language capabilities while adding native visual perception and advanced visual...",
-    "supports_image": true,
-    "context_length": 131072,
-    "inputs": [
-      "text",
-      "image",
-      "video"
     ],
     "outputs": [
       "text"
